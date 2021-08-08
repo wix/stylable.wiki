@@ -1,1 +1,1 @@
-Welcome to the stylable wiki!
+Welcome to the Stylable wiki!
