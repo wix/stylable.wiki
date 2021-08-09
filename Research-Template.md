@@ -1,5 +1,8 @@
 # Research Template
 
+Copy the template below to start a new research task.
+
+```
 ### description
 <what is this and why are we doing it>
 
@@ -18,3 +21,4 @@
 ### tasks overview
 <breakdown effort into independent work units>
 <e.g. code changes, refactors, tests, additional research, documentation, deprecation plans, etc...>
+```
