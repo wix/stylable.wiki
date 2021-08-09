@@ -1,5 +1,3 @@
-# Research Template
-
 Copy the template below to start a new research task.
 
 ```
