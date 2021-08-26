@@ -4,9 +4,6 @@ Copy the template below to start a new research task.
 ### description
 <what is this and why are we doing it>
 
-### tags
-<keywords that relate to this task>
-
 ### related issues
 <existing issues about the task>
 
