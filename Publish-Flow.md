@@ -8,4 +8,5 @@ Steps to perform at repository root:
 4. `rm -rf package-lock.json` 
 5. `npm i` (will regenerate the package-lock)
 6. commit `<NEW VERSION>` (e.g. `v4.10.0`)
-7. `git push; git push --tags`
+7. `git tag <NEW VERSION>` (e.g. `v4.10.0`)
+8. `git push; git push --tags`
