@@ -2,11 +2,12 @@ Currently due to `npm` not updating `package-lock.json` files for local monorepo
 
 Steps to perform at repository root:
 
-1. clean, build and test the repo before release as always
-2. `npx lerna version <patch|minor|major> --force-publish --no-push --no-git-tag-version`
-3. `git clean -fdx` (important to remove all `node_modules`)
-4. `rm -rf package-lock.json` 
-5. `npm i` (will regenerate the package-lock)
-6. commit `<NEW VERSION>` (e.g. `v4.10.0`)
-7. `git tag <NEW VERSION>` (e.g. `v4.10.0`)
-8. `git push; git push --tags`
+1. pull latest master
+2. clean, build and test the repo before release as always
+3. `npx lerna version <patch|minor|major> --force-publish --no-push --no-git-tag-version`
+4. `git clean -fdx` (important to remove all `node_modules`)
+5. `rm -rf package-lock.json` 
+6. `npm i` (will regenerate the package-lock)
+7. commit `<NEW VERSION>` (e.g. `v4.10.0`)
+8. `git tag <NEW VERSION>` (e.g. `v4.10.0`)
+9. `git push; git push --tags`
