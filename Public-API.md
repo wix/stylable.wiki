@@ -17,7 +17,7 @@ high level APIs "_[action] [context]_":
  - **parse** - `parseStylesheet`
  - **transform** - `transformSelector` / `transformAST` / `transformSelector`
 
-### contextual API sugar
+## contextual API sugar
 
 Some APIs are commonly used and might be cumbersome or complex so a simpler alternative is exposed on `Stylable` / `StylableMeta` instances:
 
