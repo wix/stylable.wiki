@@ -1,13 +1,42 @@
-Currently due to `npm` not updating `package-lock.json` files for local monorepo package, we perform a manually controlled release.
+To release a new version (e.g. `v4.10.1`):
 
-Steps to perform at repository root:
 
-1. pull latest `master`
-2. clean, build and test the repository before release as always
-3. `npx lerna version <patch|minor|major> --force-publish --no-push --no-git-tag-version`
-4. `git clean -fdx` (important to remove all `node_modules`)
-5. `rm package-lock.json`
-6. `npm i` (will regenerate the package-lock)
-7. commit `<NEW VERSION>` (e.g. `v4.10.0`)
-8. `git tag <NEW VERSION>` (e.g. `v4.10.0`)
-9. `git push && git push --tags`
+```sh
+# validate npm@8.6.0 or above is used
+npm -v
+
+# validate current directory is the root of the repository
+pwd
+
+# validate current branch is `master`
+git checkout master
+
+# validate no local changes to already commit files
+git reset --hard
+
+# validate local copy has all changes from upstream
+git pull
+
+# remove any non-committed files (node_modules, dist, etc)
+git clean -fdx
+
+# install and test
+npm it
+
+# bump the "version" of each package and any request for bumped packages
+npm version v4.10.1 -ws --save
+
+# ensure package-lock.json is finalized with bumped requests (previous step only partially updates it)
+npm i
+
+# add and commit changed files
+git commit -am v4.10.1
+
+# create a git tag for the new commit
+# the -m creates an annotated tag for --follow-tags in next step
+git tag v4.10.1 -m v4.10.1
+
+# push both commmit and tag
+# up to this point nothing got pushed
+git push --follow-tags
+```
