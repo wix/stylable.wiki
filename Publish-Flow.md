@@ -11,7 +11,7 @@ pwd
 # validate current branch is `master`
 git checkout master
 
-# validate no local changes to already commit files
+# validate no local changes to already committed files
 git reset --hard
 
 # validate local copy has all changes from upstream
