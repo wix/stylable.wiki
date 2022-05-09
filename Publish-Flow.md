@@ -36,7 +36,6 @@ git commit -am v4.10.1
 # the -m creates an annotated tag for --follow-tags in next step
 git tag v4.10.1 -m v4.10.1
 
-# push both commmit and tag
-# up to this point nothing got pushed
+# push both commit and tag upstream (up to this point nothing got pushed)
 git push --follow-tags
 ```
