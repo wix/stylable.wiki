@@ -1,5 +1,4 @@
-To release a new version (e.g. `v4.10.1`):
-
+To release a new version, replace `<version>` with the new version (e.g. `v4.1.2`; notice the prefix `v`):
 
 ```sh
 # validate npm@8.6.0 or above is used
@@ -24,17 +23,17 @@ git clean -fdx
 npm it
 
 # bump the "version" of each package and any request for bumped packages
-npm version v4.10.1 -ws --save
+npm version <version> -ws --save
 
 # ensure package-lock.json is finalized with bumped requests (previous step only partially updates it)
 npm i
 
 # add and commit changed files
-git commit -am v4.10.1
+git commit -am <version>
 
 # create a git tag for the new commit
 # the -m creates an annotated tag for --follow-tags in next step
-git tag v4.10.1 -m v4.10.1
+git tag <version> -m <version>
 
 # push both commit and tag upstream (up to this point nothing got pushed)
 git push --follow-tags
