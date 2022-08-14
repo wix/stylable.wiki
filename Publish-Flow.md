@@ -1,4 +1,4 @@
-To release a new version, replace `<version>` with the new version (e.g. `v4.1.2`; notice the prefix `v`):
+To release a new version, replace `<version>` with the new version (e.g. `4.1.2`; notice the prefix `v` in messages):
 
 ```sh
 # validate npm@8.6.0 or above is used
