@@ -29,11 +29,11 @@ npm version <version> -ws --save
 npm i
 
 # add and commit changed files
-git commit -am <version>
+git commit -am v<version>
 
 # create a git tag for the new commit
 # the -m creates an annotated tag for --follow-tags in next step
-git tag <version> -m <version>
+git tag v<version> -m v<version>
 
 # push both commit and tag upstream (up to this point nothing got pushed)
 git push --follow-tags
